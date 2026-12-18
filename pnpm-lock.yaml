@@ -13,7 +13,7 @@ catalogs:
       specifier: ^4.0.9
       version: 4.0.9
     '@types/node':
-      specifier: ^22.20.7
+      specifier: ^22.20.8
       version: 22.20.8
     js-yaml:
       specifier: ^4.3.3
