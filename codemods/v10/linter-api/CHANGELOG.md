@@ -1,5 +1,11 @@
 # @eslint/v9-to-v10-linter-api
 
+## 1.1.2
+
+### Patch Changes
+
+- 704f835: Avoid adding TODO comments to unrelated objects that share method names with `Linter`.
+
 ## 1.1.1
 
 ### Patch Changes
